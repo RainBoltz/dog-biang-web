@@ -33,5 +33,6 @@
   "witness_fov_deg": 120,
   "witness_distance_m": 12,
   "panic_duration_s": 5,
-  "max_same_role_per_match": 2
+  "max_same_role_per_match": 2,
+  "fake_creep_settle_timeout_s": 6
 }
